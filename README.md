@@ -9,7 +9,7 @@ For the main task of the challenge, participants will receive 21 real space cosm
 Fill the form at https://docs.google.com/forms/d/e/1FAIpQLScXyosaYe8h4LH8TAEq9Cx5hkN_hsPXhs_A_3doZlS-npBbdw/viewform?usp=dialog to register your team for the challenge. 
 
 ## Survey specifications:
-The Data Challenge 2 will prepare for the analysis of the medium-tier HLWAS. The survey footprint area is 2330 square degrees, and the effective number density per redshift bin is 37.78 galaxies per squared arcminutes.
+The Data Challenge 2 will prepare for the analysis of the medium-tier HLWAS. The survey footprint area is 2330 square degrees, and the effective number density is 37.78 galaxies per squared arcminutes.
 
 
 ## Data vector specifications:
